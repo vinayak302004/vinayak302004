@@ -45,12 +45,6 @@ I enjoy building impactful projects and contributing to open source.
 
 ---
 
-## 📊 GitHub Stats
-
-![Vinayak's GitHub stats](https://github-readme-stats.vercel.app/api?username=vinayak302004\&show_icons=true)
-
----
-
 ## 🔥 Projects
 
 ### 📌 Smart Attendance System (Capstone)
