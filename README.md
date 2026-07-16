@@ -56,12 +56,12 @@ I enjoy building impactful projects and contributing to open source.
 
 * Responsive personal portfolio showcasing my skills, projects, certifications, and experience
 * Built with HTML, CSS, and JavaScript featuring smooth animations and a modern UI
+* 🔗 https://vinayakdhulubulu.netlify.app/
 
 ### 🌱 Crop Recommendation System
 
 * Machine Learning model (Random Forest)
 * Flask backend + Web UI
-* 🔗 https://vinayakdhulubulu.netlify.app/
 
 ### 🌍 Travel Website
 
