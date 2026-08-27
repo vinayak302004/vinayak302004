@@ -1,123 +1,258 @@
-# 👋 Hi, I'm Vinayak Dhulubulu
+# 👋 Hi, I'm Vinayak Sanjay Dhulubulu
 
-🎓 B.Tech CSE (AIML) Student | 🤖 AI/ML Enthusiast | 💻 Full Stack Developer
-📍 Rajarambapu Institute of Technology (RIT), Islampur
+### CSE (AIML) Engineer | Full Stack Developer | AI/ML Enthusiast
+
+🎓 **B.Tech CSE (AIML)** | Minor in **Robotics & Automation**
+📍 Rajarambapu Institute of Technology, Islampur
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/vinayak302004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/vinayak-dhulubulu-b4a824287)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/Vinayak_Dhulubulu/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://vinayakdhulubulu.netlify.app/)
 
 ---
 
 ## 🚀 About Me
 
-I am a passionate Computer Science (AIML) student with a strong interest in **Data Structures & Algorithms, Web Development, and Artificial Intelligence**.
+I am a **Final Year B.Tech student in Computer Science (AIML)** with a strong interest in **Java, Data Structures & Algorithms, Full Stack Development, and Artificial Intelligence**.
 
-Currently serving as **Software Team Lead at GDG On Campus RIT**, where I lead projects, mentor students, and conduct technical sessions.
+I enjoy building practical applications, solving programming problems, exploring new technologies, and contributing to open-source projects.
 
-I enjoy building impactful projects and contributing to open source.
+Currently, I serve as the **Software Team Lead at Google Developer Group (GDG) On Campus RIT**, where I mentor students, conduct technical sessions, and support collaborative software development.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming
+### 💻 Languages
 
-* Java
-* Python
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
 
 ### 🌐 Web Development
 
-* HTML, CSS, JavaScript
-* React.js, Node.js
-* Angular
-* PostgreSQL
+![React](https://img.shields.io/badge/React.js-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
 
-### 🤖 AI/ML
+### 🗄️ Databases
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square\&logo=postgresql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
+
+### 🤖 AI / ML
 
 * Machine Learning
 * Deep Learning
-* NLP
+* Natural Language Processing (NLP)
+* AI / LLM Applications
+
+### 🧠 DSA & Programming
+
+* Data Structures & Algorithms
+* Problem Solving
+* Object-Oriented Programming
+* Competitive Programming
 
 ### ⚙️ Tools & Technologies
 
-* Git & GitHub
-* Docker
-* Jenkins
-* Electron
-* WordPress
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square\&logo=jenkins\&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square\&logo=electron\&logoColor=white)
 
 ---
 
-## 🔥 Projects
+# 🔥 Featured Projects
 
-### 📌 Smart Attendance System (Capstone)
+## 🤖 Razorpay GrowthAI
 
-* QR-based + Face Recognition + GPS verification
-* Built using AI & Web Technologies
+**AI-Powered Revenue Growth & Agentic Commerce Platform**
 
-### 🌐 Personal Portfolio Website
+🔗 [GitHub Repository](https://github.com/vinayak302004/Razorpay_GrowthAI)
 
-* Responsive personal portfolio showcasing my skills, projects, certifications, and experience
-* Built with HTML, CSS, and JavaScript featuring smooth animations and a modern UI
-* 🔗 https://vinayakdhulubulu.netlify.app/
+**Tech Stack:** React.js, Vite, JavaScript (ES6+), Node.js, Express.js, AI/LLM, Prisma, SQLite, Razorpay APIs
 
-### 🌱 Crop Recommendation System
-
-* Machine Learning model (Random Forest)
-* Flask backend + Web UI
-
-### 🌍 Travel Website
-
-🔗 https://cmtravelworld.netlify.app
-
-### 🍲 Mom’s Kitchen (Recipe Website)
-
-* React + Node.js based full-stack project
+* Built an **AI-powered revenue growth and agentic commerce platform** for merchants.
+* Analyzes merchant data to identify actionable **product growth opportunities**.
+* Generates intelligent recommendations for **upselling and cross-selling**.
+* Provides a merchant-focused analytics dashboard for understanding business performance.
+* Integrated **Razorpay Test Mode APIs** to simulate payment and checkout workflows.
+* Uses AI/LLM capabilities to generate actionable growth recommendations.
 
 ---
 
-## 💼 Experience
+## 📌 Proxy-Resistant Real-Time QR-Based Smart Attendance System
 
-### 👨‍💻 Software Team Lead
+**Capstone Project — Ongoing**
 
-**Google Developer Group (GDG) On Campus RIT**
-📅 Oct 2025 – Present
+🔗 [GitHub Repository](https://github.com/vinayak302004/Proxy_Resistant_Attendance_System)
 
-* Leading development projects
-* Mentoring students in DSA & System Design
-* Conducting sessions on Java, Git, Electron
+**Tech Stack:** React.js, TypeScript, Artificial Intelligence, Deep Learning (CNN)
 
----
-
-## 🏆 Achievements
-
-* 🎯 Selected in **Top 15,000 – Google Big Code Challenge**
-* 🧠 Solved **100+ DSA problems on LeetCode**
-* 👨‍💻 GDG Software Team Lead
+* Developing a **real-time smart attendance system** designed to prevent proxy attendance.
+* Uses **dynamic QR authentication** for secure attendance marking.
+* Integrates **face recognition** for student identity verification.
+* Implements **AI-based liveness detection** to help prevent spoofing attempts.
+* Combines multiple verification mechanisms to improve attendance security and reliability.
 
 ---
 
-## 📜 Certifications
+# 💼 Leadership & Open Source Experience
 
-* NPTEL DSA (IIT Kharagpur)
-* Web Development (Udemy)
-* MongoDB (GeeksforGeeks)
-* Deloitte Technology Simulation
+## 👨‍💻 Google Developer Group (GDG) On Campus RIT
 
----
+### Software Team Lead
 
-## 📫 Connect With Me
+**Member → Co-Lead → Lead** | **Jun 2024 – Present**
 
-* 🔗 GitHub: https://github.com/vinayak302004
-* 💼 LinkedIn: https://www.linkedin.com/in/vinayak-dhulubulu-b4a824287
-* 🧠 LeetCode: https://leetcode.com/u/Vinayak_Dhulubulu
-* 📧 Email: [vinayakdhulubulu45@gmail.com](mailto:vinayakdhulubulu45@gmail.com)
+* Led software-team activities and mentored members in **DSA, OOP, Git/GitHub, and software development**.
+* Conducted technical sessions on **Java, Git, and Electron**.
+* Guided members in **DSA and system-design fundamentals** through problem-solving and project-based learning.
+* Supported collaborative software development and technical project activities.
 
 ---
 
-## 🎯 Goals
+## 🌍 Open Source — AOSSIE
 
-* Crack top tech internships 🚀
-* Contribute to impactful open-source projects
-* Build scalable AI-powered applications
+**Australian Open Source Software Innovation and Education**
+
+### 🔹 Rein — Cross Platform Remote Input System
+
+**Tech:** TypeScript, Electron
+
+* Developed features and fixed UI issues in a cross-platform TypeScript/Electron application.
+* Improved project configuration and dependency management.
+* Implemented **cross-platform Electron packaging** and CI/CD workflows.
+* Successfully merged **4+ Pull Requests** into the main repository.
+
+### 🔹 DebateAI
+
+**Tech:** React, Tailwind CSS
+
+* Improved responsive UI across **authentication, profile, and debate-room interfaces**.
+* Built reusable UI components for better maintainability.
+* Enhanced **multiline messaging and theme support**.
+* Successfully merged **4+ Pull Requests** into the project.
 
 ---
 
-⭐ If you like my work, feel free to star my repositories!
+# 🏆 Research & Achievements
+
+📄 **Published Research Paper**
+
+**“Handwritten Character Recognition Using Deep Learning”**
+
+Published in the **International Journal of Scientific Research and Engineering Development (IJSRED)**.
+
+🔗 [Research Paper](#)
+
+---
+
+🎯 **The Big Code Challenge — Google**
+
+Selected for **Round 1** among the **Top 15,000** participants.
+
+---
+
+🧠 **DSA Problem Solving**
+
+Solved **100+ problems on LeetCode**.
+
+---
+
+# 📜 Certifications
+
+* 🏆 **NPTEL — Data Structures and Algorithms Using Java**
+  IIT Kharagpur | 12 Weeks
+
+* 💻 **Web Development** — Udemy
+
+* 🍃 **MongoDB** — GeeksforGeeks
+
+* 🧠 **GfG 160 Days of Problem Solving**
+
+* 💼 **Deloitte Technology Job Simulation**
+
+---
+
+# 🎓 Education
+
+### Rajarambapu Institute of Technology, Islampur
+
+**B.Tech — Computer Science & Engineering (AIML)**
+**Minor:** Robotics & Automation
+**CGPA:** 8.7 / 10 *(6th Semester)*
+**2023 – 2027**
+
+### Willingdon College, Sangli
+
+**HSC — 71%**
+**2021 – 2023**
+
+### Ideal English School, Miraj, Sangli
+
+**SSC — 71%**
+**2011 – 2021**
+
+---
+
+# 🎨 Hobbies
+
+* ✈️ Travelling
+* ✏️ Sketching
+* 🌱 Gardening
+* 🎥 Videography & Photography
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/vinayak302004">
+<img src="https://img.shields.io/badge/GitHub-Vinayak%20Dhulubulu-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vinayak-dhulubulu-b4a824287">
+<img src="https://img.shields.io/badge/LinkedIn-Vinayak%20Dhulubulu-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://leetcode.com/u/Vinayak_Dhulubulu/">
+<img src="https://img.shields.io/badge/LeetCode-Vinayak_Dhulubulu-FFA116?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<a href="https://vinayakdhulubulu.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=google-chrome"/>
+</a>
+
+</p>
+
+📧 **Email:** [vinayakdhulubulu45@gmail.com](mailto:vinayakdhulubulu45@gmail.com)
+
+---
+
+# 🎯 Current Goals
+
+* 🚀 Crack top software engineering internships and opportunities
+* 🧠 Strengthen **DSA and problem-solving skills**
+* 🤖 Build impactful **AI-powered applications**
+* 🌍 Contribute to more **open-source projects**
+* 💻 Improve my skills in **Full Stack & Backend Development**
+
+---
+
+<p align="center">
+  <b>⭐ If you like my work, feel free to star my repositories!</b>
+</p>
+
+<p align="center">
+  <i>Building. Learning. Contributing. 🚀</i>
+</p>
