@@ -218,24 +218,25 @@ Solved **100+ problems on LeetCode**.
 <p align="center">
 
 <a href="https://github.com/vinayak302004">
-<img src="https://img.shields.io/badge/GitHub-Vinayak%20Dhulubulu-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/vinayak-dhulubulu-b4a824287">
-<img src="https://img.shields.io/badge/LinkedIn-Vinayak%20Dhulubulu-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/Vinayak_Dhulubulu/">
-<img src="https://img.shields.io/badge/LeetCode-Vinayak_Dhulubulu-FFA116?style=for-the-badge&logo=leetcode"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="https://vinayakdhulubulu.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge&logo=google-chrome"/>
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
 </p>
 
 📧 **Email:** [vinayakdhulubulu45@gmail.com](mailto:vinayakdhulubulu45@gmail.com)
+
 
 ---
 
