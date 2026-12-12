@@ -74,7 +74,7 @@ Currently, I serve as the **Software Team Lead at Google Developer Group (GDG) O
 
 ## 🤖 Razorpay GrowthAI
 
-**AI-Powered Revenue Growth & Agentic Commerce Platform**
+**AI-Powered Revenue Growth & Agentic Commerce Platform - Completed**
 
 🔗 [GitHub Repository](https://github.com/vinayak302004/Razorpay_GrowthAI)
 
@@ -91,7 +91,7 @@ Currently, I serve as the **Software Team Lead at Google Developer Group (GDG) O
 
 ## 📌 Proxy-Resistant Real-Time QR-Based Smart Attendance System
 
-**Capstone Project — Ongoing**
+**Capstone Project — Completed**
 
 🔗 [GitHub Repository](https://github.com/vinayak302004/Proxy_Resistant_Attendance_System)
 
@@ -111,7 +111,7 @@ Currently, I serve as the **Software Team Lead at Google Developer Group (GDG) O
 
 ### Software Team Lead
 
-**Member → Co-Lead → Lead** | **Jun 2024 – Present**
+**Member → Co-Lead → Lead** | **Jun 2024 – Sept 2026**
 
 * Led software-team activities and mentored members in **DSA, OOP, Git/GitHub, and software development**.
 * Conducted technical sessions on **Java, Git, and Electron**.
@@ -141,6 +141,27 @@ Currently, I serve as the **Software Team Lead at Google Developer Group (GDG) O
 * Built reusable UI components for better maintainability.
 * Enhanced **multiline messaging and theme support**.
 * Successfully merged **4+ Pull Requests** into the project.
+
+## 🏭 Industry Experience
+
+### Siemens Digital Industries Software — SIRP 2026
+
+**Siemens Industry Readiness Program | 2026**
+
+**Project: SmartPredictAI — Industrial AI Predictive Maintenance & Machine Failure Prediction System**
+
+**Tech Stack:** Siemens AI Studio (RapidMiner), Mendix, Machine Learning, Random Forest, Decision Tree
+
+- Successfully completed the **Siemens Industry Readiness Program (SIRP) 2026** conducted by Siemens Digital Industries Software.
+- Developed **SmartPredictAI**, an AI-powered predictive maintenance system for industrial machine failure prediction.
+- Designed and evaluated machine learning workflows using **Siemens AI Studio (RapidMiner)**.
+- Implemented Random Forest and Decision Tree classification models, achieving **98.57% accuracy with Random Forest**.
+- Developed a **Mendix-based application** to visualize machine predictions, failure risks, and maintenance alerts.
+- Integrated machine learning predictions into the application using CSV-based data import workflows.
+- Gained practical experience in industrial AI, predictive analytics, machine learning, and low-code application development.
+
+---
+
 
 ---
 
